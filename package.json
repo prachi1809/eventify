@@ -1,5 +1,5 @@
 {
-  "name": "gatherly-event-booking",
+  "name": "eventify-event-booking",
   "version": "1.0.0",
   "private": true,
   "description": "MERN event booking app (run both servers with one command)",

@@ -5,7 +5,7 @@ Users browse and book events and get a printable ticket; admins manage events an
 
 ## Abstract
 
-Booking tickets for local events is often done through phone calls, spreadsheets or unreliable forms, which leads to double bookings and no record of who is attending. Gatherly replaces that with a single web application: an event catalogue with search and filters, secure user accounts, real-time seat tracking that prevents overbooking, ticket references, and an admin dashboard with sales figures.
+Booking tickets for local events is often done through phone calls, spreadsheets or unreliable forms, which leads to double bookings and no record of who is attending. Eventify replaces that with a single web application: an event catalogue with search and filters, secure user accounts, real-time seat tracking that prevents overbooking, ticket references, and an admin dashboard with sales figures.
 
 ## Features
 

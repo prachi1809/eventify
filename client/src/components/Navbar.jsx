@@ -14,7 +14,7 @@ export default function Navbar() {
     <header className="navbar">
       <div className="container navbar-inner">
         <Link to="/" className="brand">
-          Gatherly
+          Eventify
         </Link>
         <nav className="nav-links">
           <NavLink to="/" end>
