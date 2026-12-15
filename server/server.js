@@ -19,7 +19,7 @@ if (!process.env.JWT_SECRET || !process.env.MONGO_URI) {
 const app = express();
 
 app.use(helmet());
-app.use(cors({ origin: process.env.CLIENT_URL || "http://localhost:5173" }));
+app.use(cors({ origin: ["https://eventify-pink-xi.vercel.app", "http://localhost:5173"] }));
 app.use(express.json({ limit: "100kb" }));
 if (process.env.NODE_ENV !== "production") app.use(morgan("dev"));
 
