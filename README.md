@@ -1,4 +1,4 @@
-# Gatherly: MERN Event Booking System
+# Eventify: MERN Event Booking System
 
 A full-stack event booking web application built with **MongoDB, Express.js, React (Vite) and Node.js**.
 Users browse and book events and get a printable ticket; admins manage events and monitor bookings.
@@ -10,24 +10,26 @@ Booking tickets for local events is often done through phone calls, spreadsheets
 ## Features
 
 **Users**
+
 - Register and log in (JWT authentication)
 - Browse upcoming events, search by name or city, filter by category
 - Book 1 to 10 tickets; seats cannot be oversold
 - View bookings, open and print a ticket with a booking reference, cancel a booking (seats are returned)
 
 **Admin**
+
 - Add, edit and delete events
 - See every booking with customer details
 - Dashboard totals: events, tickets sold, revenue
 
 ## Tech stack
 
-| Layer      | Technology                                              |
-| ---------- | ------------------------------------------------------- |
-| Frontend   | React 18, React Router 6, Axios, Vite, plain CSS        |
-| Backend    | Node.js, Express 4                                      |
-| Database   | MongoDB with Mongoose 8                                 |
-| Security   | JWT, bcrypt, Helmet, CORS, rate limiting on auth routes |
+| Layer    | Technology                                              |
+| -------- | ------------------------------------------------------- |
+| Frontend | React 18, React Router 6, Axios, Vite, plain CSS        |
+| Backend  | Node.js, Express 4                                      |
+| Database | MongoDB with Mongoose 8                                 |
+| Security | JWT, bcrypt, Helmet, CORS, rate limiting on auth routes |
 
 ## Architecture
 
@@ -134,21 +136,21 @@ event-booking-app/
 
 ## API reference
 
-| Method | Route                    | Access | Purpose                          |
-| ------ | ------------------------ | ------ | -------------------------------- |
-| POST   | /api/auth/register       | public | Create account                   |
-| POST   | /api/auth/login          | public | Log in, returns JWT              |
-| GET    | /api/auth/me             | user   | Current user                     |
-| GET    | /api/events              | public | List events (search, category, upcoming) |
-| GET    | /api/events/:id          | public | One event                        |
-| POST   | /api/events              | admin  | Create event                     |
-| PUT    | /api/events/:id          | admin  | Update event                     |
-| DELETE | /api/events/:id          | admin  | Delete event and its bookings    |
-| POST   | /api/bookings            | user   | Book tickets                     |
-| GET    | /api/bookings/mine       | user   | My bookings                      |
-| GET    | /api/bookings/:id        | owner/admin | One booking (ticket)        |
-| PUT    | /api/bookings/:id/cancel | owner/admin | Cancel a booking            |
-| GET    | /api/bookings            | admin  | All bookings                     |
+| Method | Route                    | Access      | Purpose                                  |
+| ------ | ------------------------ | ----------- | ---------------------------------------- |
+| POST   | /api/auth/register       | public      | Create account                           |
+| POST   | /api/auth/login          | public      | Log in, returns JWT                      |
+| GET    | /api/auth/me             | user        | Current user                             |
+| GET    | /api/events              | public      | List events (search, category, upcoming) |
+| GET    | /api/events/:id          | public      | One event                                |
+| POST   | /api/events              | admin       | Create event                             |
+| PUT    | /api/events/:id          | admin       | Update event                             |
+| DELETE | /api/events/:id          | admin       | Delete event and its bookings            |
+| POST   | /api/bookings            | user        | Book tickets                             |
+| GET    | /api/bookings/mine       | user        | My bookings                              |
+| GET    | /api/bookings/:id        | owner/admin | One booking (ticket)                     |
+| PUT    | /api/bookings/:id/cancel | owner/admin | Cancel a booking                         |
+| GET    | /api/bookings            | admin       | All bookings                             |
 
 ## Security measures
 
